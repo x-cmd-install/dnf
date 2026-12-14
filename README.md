@@ -14,13 +14,13 @@ x install dnf
 
 ## Code insight
 
-Total: **43,989** lines of code across **289** files in the top 5 languages.
+Total: **44,063** lines of code across **289** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 31,219 | 4,670 | 6,374 | 195 |
-| ReStructuredText | 7,316 | 0 | 2,967 | 30 |
-| RPMSpecfile | 3,313 | 69 | 574 | 25 |
+| ReStructuredText | 7,354 | 0 | 2,969 | 30 |
+| RPMSpecfile | 3,349 | 69 | 574 | 25 |
 | Xml | 771 | 0 | 1 | 13 |
 | Yaml | 698 | 0 | 0 | 26 |
 
@@ -41,35 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `4.24.0` (2025-10-21)
-- **Last commit**: 2026-12-08
-- **Assets in release**: 2
+- **Latest**: `4.25.0` (2026-12-14)
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 1,384 · **Forks**: 430 · **Open issues**: 203 · **Contributors**: 233
+- **Stars**: 1,384 · **Forks**: 429 · **Open issues**: 203 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1085 · **Open PRs**: 15 · **Closed issues**: 156 · **Open issues**: 47 · **Commits**: 9812
+- **Releases**: 39 · **Merged PRs**: 1086 · **Open PRs**: 15 · **Closed issues**: 156 · **Open issues**: 47 · **Commits**: 9813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 5 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-14 | 0 | 9 | 2 | 2 | 2 | 0 |
-| 90d | 2026-09-14 | 0 | 11 | 2 | 2 | 2 | 0 |
-| last180d | 2026-06-16 | 0 | 20 | 2 | 8 | 2 | 0 |
-| 360d | 2025-12-18 | 0 | 52 | 5 | 12 | 7 | 0 |
-| last720d | 2024-12-23 | 2 | 105 | 7 | 40 | 14 | 110 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [dnf-4.24.0.tar.gz](https://github.com/rpm-software-management/dnf/releases/download/4.24.0/dnf-4.24.0.tar.gz) | 2.1 MiB | `native/unknown` |
-| [dnf-4.24.0.tar.gz.asc](https://github.com/rpm-software-management/dnf/releases/download/4.24.0/dnf-4.24.0.tar.gz.asc) | 833 B | `other` |
+| 30d | 2026-11-14 | 1 | 6 | 2 | 0 | 1 | 2 |
+| last60d | 2026-10-15 | 1 | 10 | 2 | 2 | 2 | 6 |
+| 90d | 2026-09-15 | 1 | 11 | 2 | 2 | 2 | 11 |
+| last180d | 2026-06-17 | 1 | 21 | 2 | 8 | 2 | 18 |
+| 360d | 2025-12-19 | 1 | 53 | 5 | 12 | 7 | 41 |
+| last720d | 2024-12-24 | 3 | 106 | 7 | 40 | 14 | 111 |
 
 ## Improve this data
 
@@ -80,4 +72,4 @@ Install metadata for dnf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:35:16Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:06:32Z._
