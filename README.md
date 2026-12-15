@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,384 · **Forks**: 429 · **Open issues**: 203 · **Contributors**: 233
+- **Stars**: 1,385 · **Forks**: 429 · **Open issues**: 203 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1086 · **Open PRs**: 15 · **Closed issues**: 156 · **Open issues**: 47 · **Commits**: 9813
+- **Releases**: 39 · **Merged PRs**: 1087 · **Open PRs**: 14 · **Closed issues**: 156 · **Open issues**: 47 · **Commits**: 9814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 6 | 2 | 0 | 1 | 2 |
-| last60d | 2026-10-15 | 1 | 10 | 2 | 2 | 2 | 6 |
-| 90d | 2026-09-15 | 1 | 11 | 2 | 2 | 2 | 11 |
-| last180d | 2026-06-17 | 1 | 21 | 2 | 8 | 2 | 18 |
-| 360d | 2025-12-19 | 1 | 53 | 5 | 12 | 7 | 41 |
-| last720d | 2024-12-24 | 3 | 106 | 7 | 40 | 14 | 111 |
+| 30d | 2026-11-15 | 1 | 7 | 1 | 0 | 1 | 3 |
+| last60d | 2026-10-16 | 1 | 11 | 1 | 2 | 2 | 7 |
+| 90d | 2026-09-16 | 1 | 12 | 1 | 2 | 2 | 12 |
+| last180d | 2026-06-18 | 1 | 22 | 1 | 8 | 2 | 19 |
+| 360d | 2025-12-20 | 1 | 54 | 4 | 12 | 7 | 42 |
+| last720d | 2024-12-25 | 3 | 107 | 6 | 40 | 14 | 112 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for dnf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:06:32Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:13:08Z._
