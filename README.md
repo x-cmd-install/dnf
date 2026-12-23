@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1087 · **Open PRs**: 17 · **Closed issues**: 156 · **Open issues**: 47 · **Commits**: 9814
+- **Releases**: 39 · **Merged PRs**: 1087 · **Open PRs**: 18 · **Closed issues**: 156 · **Open issues**: 47 · **Commits**: 9814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 4 | 4 | 0 | 1 | 3 |
-| last60d | 2026-10-23 | 1 | 10 | 4 | 1 | 2 | 7 |
-| 90d | 2026-09-23 | 1 | 11 | 4 | 2 | 2 | 12 |
-| last180d | 2026-06-25 | 1 | 22 | 4 | 8 | 2 | 19 |
-| 360d | 2025-12-27 | 1 | 54 | 7 | 11 | 7 | 42 |
-| last720d | 2025-01-01 | 3 | 107 | 9 | 40 | 14 | 112 |
+| 30d | 2026-11-23 | 1 | 4 | 5 | 0 | 1 | 3 |
+| last60d | 2026-10-24 | 1 | 10 | 5 | 1 | 2 | 7 |
+| 90d | 2026-09-24 | 1 | 11 | 5 | 2 | 2 | 12 |
+| last180d | 2026-06-26 | 1 | 22 | 5 | 8 | 2 | 19 |
+| 360d | 2025-12-28 | 1 | 54 | 8 | 11 | 7 | 42 |
+| last720d | 2025-01-02 | 3 | 107 | 10 | 40 | 14 | 112 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for dnf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:57Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:03:58Z._
