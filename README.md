@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,386 · **Forks**: 430 · **Open issues**: 203 · **Contributors**: 233
+- **Stars**: 1,387 · **Forks**: 430 · **Open issues**: 203 · **Contributors**: 233
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 4 | 6 | 0 | 1 | 2 |
-| last60d | 2026-10-29 | 1 | 10 | 6 | 1 | 2 | 7 |
-| 90d | 2026-09-29 | 1 | 11 | 6 | 2 | 2 | 12 |
-| last180d | 2026-07-01 | 1 | 21 | 6 | 8 | 2 | 17 |
-| 360d | 2026-01-02 | 1 | 54 | 9 | 11 | 7 | 42 |
-| last720d | 2025-01-07 | 3 | 107 | 11 | 40 | 14 | 112 |
+| 30d | 2026-11-29 | 1 | 4 | 6 | 0 | 1 | 2 |
+| last60d | 2026-10-30 | 1 | 10 | 6 | 1 | 2 | 7 |
+| 90d | 2026-09-30 | 1 | 11 | 6 | 2 | 2 | 12 |
+| last180d | 2026-07-02 | 1 | 21 | 6 | 8 | 2 | 17 |
+| 360d | 2026-01-03 | 1 | 54 | 9 | 11 | 7 | 42 |
+| last720d | 2025-01-08 | 3 | 107 | 11 | 40 | 14 | 111 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for dnf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:16:49Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:25Z._
